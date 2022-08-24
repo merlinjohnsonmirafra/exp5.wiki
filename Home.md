@@ -38,9 +38,10 @@ typedef struct{
 
 Typedef uses for when we need more than one variable to share the same enumeration values. Without Typedef we need to g  
  
-###**Syntax**  
+###**Syntax**    
 
-typedef enum data type   
+enum { <values> } <variable_name>;
+   
 
 ### **Example**  
 
