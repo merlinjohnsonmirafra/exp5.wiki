@@ -26,9 +26,11 @@ Without Typedef, Structure may happen some compile errors in large complex testb
 
 ### **Syntax:**    
 
-typedef struct{  
-        member declarations;  
-    }structure name;
+typedef struct {   
+         //Declaration of struct numbers     
+         datatype name;  
+         datatype name;  
+         }structure_name;
 
 ### **Example:**  
 
