@@ -37,10 +37,10 @@ The above example and output shows that how typedef avoids the compiler error in
 
 Without Typedef, Structure may happen some compile errors in large complex testbenches. Typedef also provide declarations make more easier.  
 
-### **Syntax:**    
+### **Syntax:**     
 
+`//Declaration of struct numbers`   
 `typedef struct {`   
-         `//Declaration of struct numbers`    
          `datatype name;`  
          `datatype name;`  
          `}structure_name;`  
