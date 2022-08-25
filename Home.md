@@ -49,7 +49,7 @@ Without Typedef, Structure may happen some compile errors in large complex testb
 `typedef struct{`  
 `string name;`  
 `byte id;`   
-`long int age;`   
+`longint age;`   
 `} personal_ details;` 
 
 ### **Output:**    
@@ -59,7 +59,7 @@ The below figure shows the output of typedef with structure datatype.
 
                                                     Fig 2: Typedef with structure  
 
-The above output shows that typedef in structure decreases the usage of longer datatypes by creating new variable.
+The above output shows that typedef in structure decreases the usage of longer datatypes by creating new variable. We can see that in example 'longint' datatype changed to 'age' ,it is a new variable that is created by using typedef in structure.   
 ## **Typedef in Enumeration**   
 
 Typedef uses for when we need more than one variable to share the same enumeration values. Without Typedef we will get syntax error. Enumeration datatype create new variable for all values.
