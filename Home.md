@@ -22,7 +22,7 @@ The main use of Typedef in class is that sometimes we use class variable before 
 `endclass` 
 
 `class fruit2`  
-`fruit1f;`  
+`fruit1 f;`  
 `endclass`  
 
 ### **Output:**  
@@ -49,8 +49,8 @@ Without Typedef, Structure may happen some compile errors in large complex testb
 
 `typedef struct{`  
 `string name;`  
-`byte id;` 
-`int age;` 
+`byte id;`   
+`int age;`   
 `} personal_ details;` 
 
 ### **Output:**    
