@@ -16,12 +16,12 @@ The main use of Typedef in class is that sometimes we use class variable before 
 
 ### **Example:**    
 
-`typedef class fruit2;` 
+`typedef class fruit2;`   
 `class fruit1;`    
 `fruit2 f;`  
 `endclass` 
 
-`class fruit2`  
+`class fruit2`    
 `fruit1 f;`  
 `endclass`  
 
