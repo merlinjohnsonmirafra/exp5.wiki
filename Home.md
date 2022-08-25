@@ -16,12 +16,12 @@ The main use of Typedef in class is that sometimes we use class variable before 
 
 ### **Example:**    
 
-`typedef class fruit2;`//Use typedef to declare fruit2  
-`class fruit1;`  //fruit1 class declaration  
+`typedef class fruit2;` 
+`class fruit1;`    
 `fruit2 f;`  
 `endclass` 
 
-`class fruit2`  //fruit2 class declaration  
+`class fruit2`  
 `fruit1 f;`  
 `endclass`  
 
@@ -39,20 +39,18 @@ Without Typedef, Structure may happen some compile errors in large complex testb
 
 ### **Syntax:**     
 
-`//Declaration of struct numbers`   
 `typedef struct {`   
          `datatype name;`  
          `datatype name;`  
          `}structure_name;`  
 
 ### **Example:**   
-
-//structure members declaration  
+ 
 `typedef struct{`  
 `string name;`  
 `byte id;`   
 `long int age;`   
-`} personal_ details;` //structure name
+`} personal_ details;` 
 
 ### **Output:**    
 
