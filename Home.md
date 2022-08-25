@@ -16,7 +16,10 @@ typedef class class_name;
 
 ### **Example:**  
 
-### **Output:**
+### **Output:**  
+
+![typedef class](https://user-images.githubusercontent.com/110484152/186602737-1d67bede-f186-4483-822b-cc8d808c1f21.png)
+
 
  
 
@@ -34,7 +37,10 @@ typedef struct {
 
 ### **Example:**  
 
-### **Output:**
+### **Output:**  
+
+![typestruct](https://user-images.githubusercontent.com/110484152/186602877-b8d33a64-3387-4ab1-b838-c4b3ec8129db.png)
+
 
 ## **Typedef in Enumeration**   
 
@@ -47,5 +53,12 @@ enum { <values> } <variable_name>;
 
 ### **Example**  
 
-### **Output**
+### **Output**    
+
+The below figure shows the typedef with enum datatype  
+![typeenum](https://user-images.githubusercontent.com/110484152/186602985-64dd1698-8a5d-4951-9a30-523acc0ad1bc.png)  
+
+                                                        Fig 2 : Packed Structure  
+
+The above output shows that enum datatype with typedef.If we didn't use typedef with enum
 
