@@ -31,7 +31,7 @@ The main use of Typedef in class is that sometimes we use class variable before 
 
                                                    Fig 1 : typedef with class  
 
-The above output shows that typedef avoids the compiler error in class1 because class2 declaration is not done  at that time. If we didn't use 'typdef class2' at the beginning , it will show some compiler error.It will display the text given inside the $display.
+The above example and output shows that how typedef avoids the compiler error in class1 because class2 declaration is not done  at that time. If we didn't use 'typdef class2' at the beginning , it will show some compiler error. It will display the text given inside the $display.
 
 ## **Typedef in Structure**  
 
