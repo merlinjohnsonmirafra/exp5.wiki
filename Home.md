@@ -4,7 +4,7 @@ Typedef used to create new identifiers from longer datatype specification. It  i
   
 ### **Syntax**  
 
-typedef <base_type> <size> <type_name>;  
+`typedef <base_type> <size> <type_name>;`  
 
 ## **Typedef in Class**   
 
@@ -12,18 +12,18 @@ The main use of Typedef in class is that sometimes we use class variable before 
   
 ### **Syntax:**  
 
-typedef class class_name;
+`typedef class class_name;`
 
 ### **Example:**    
 
-typedef class fruit2;  
-class fruit1;  
-fruit2 f;  
-endclass  
+`typedef class fruit2;`  
+`class fruit1;`  
+`fruit2 f;`  
+`endclass` 
 
-class fruit2  
-fruit1f;  
-endclass  
+`class fruit2`  
+`fruit1f;`  
+`endclass`  
 
 ### **Output:**  
 
@@ -41,17 +41,17 @@ Without Typedef, Structure may happen some compile errors in large complex testb
 
 typedef struct {   
          //Declaration of struct numbers     
-         datatype name;  
-         datatype name;  
-         }structure_name;
+         `datatype name;`  
+         `datatype name;`  
+         `}structure_name;`  
 
 ### **Example:**   
 
-typedef struct{  
-string name;  
-byte id;  
-int age;  
-} personal_ details; 
+`typedef struct{`  
+`string name;`  
+`byte id;` 
+`int age;` 
+`} personal_ details;` 
 
 ### **Output:**    
 
@@ -68,11 +68,11 @@ Typedef uses for when we need more than one variable to share the same enumerati
  
 ### **Syntax**    
 
- enum { values } <type_name>;
+ `enum { values } <type_name>;`
 
 ### **Example**    
 
-typedef enum {RORITO,FLAIRFX,REYNOLDS} <e_pen>;
+`typedef enum {RORITO,FLAIRFX,REYNOLDS} <e_pen>;`
 
 ### **Output**    
 
