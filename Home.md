@@ -1,6 +1,6 @@
 # **Typedef**    
 
-Typedef used to create new identifiers from longer datatype specification. It  is similar to alias command. Typedef uses mainly in complex testbenches in System Verilog because it replaces the longer datatypes like int, byte ,real with identifiers in the code. Typedef uses in Class, Structure and  Enumeration to  make the declarations  easier.  
+Typedef used to create new identifiers from longer datatype specification. It  is similar to alias command. Typedef uses mainly in complex testbenches in System Verilog because it replaces the longer datatypes like int(unsigned longint, signed shortint), byte ,bit[7:0],logic[7:0] with identifiers in the code. Typedef uses in Class, Structure and  Enumeration to  make the datatype declarations  easier.  
   
 ### **Syntax**  
 
