@@ -31,10 +31,7 @@ endclass
 
                                                    Fig 1 : typedef with class  
 
-The above output shows that typedef should be used  
-
-
- 
+The above output shows that typedef avoids the compiler error in class1 because class2 declaration is not done  at that time. If we didn't use 'typdef class2' at the beginning , it will show some compiler error.
 
 ## **Typedef in Structure**  
 
@@ -61,22 +58,19 @@ int age;
 The below figure shows the output of typedef with structure datatype.
 ![12](https://user-images.githubusercontent.com/110484152/186636386-2301edc3-eda9-498c-b038-84e4c3de68a4.png)
 
-The above output shows that typedef   
-
-
-
+The above output shows that typedef  in structure decreases the usage of longer datatypes by creating new variable. It can be used for whole program .   
 
 ## **Typedef in Enumeration**   
 
-Typedef uses for when we need more than one variable to share the same enumeration values. Without Typedef we need to g  
+Typedef uses for when we need more than one variable to share the same enumeration values. Without Typedef we will get syntax error. Enumeration datatype create new variable for all values.
  
 ### **Syntax**    
 
- enum { <values> } <type_name>;
+ enum { values } <type_name>;
 
 ### **Example**    
 
-typedef enum {RORITO,FLAIRFX,REYNOLDS} <type_name>;
+typedef enum {RORITO,FLAIRFX,REYNOLDS} <e_pen>;
 
 ### **Output**    
 
