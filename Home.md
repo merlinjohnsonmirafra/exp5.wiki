@@ -59,16 +59,14 @@ The below figure shows the output of typedef with structure datatype.
 
                                                     Fig 2: Typedef with structure  
 
-The above output shows that typedef  in structure decreases the usage of longer datatypes by creating new variable. It can be used for whole program .
-Here 'longint' datatype convert to a new variable 'age' using typedef. So we can use 'age' instead of 'longint' in whole code.   
-
+The above output shows that typedef in structure decreases the usage of longer datatypes by creating new variable.
 ## **Typedef in Enumeration**   
 
 Typedef uses for when we need more than one variable to share the same enumeration values. Without Typedef we will get syntax error. Enumeration datatype create new variable for all values.
  
 ### **Syntax:**    
 
- `enum { values } <type_ name>;`
+ `typedef enum { values } <type_ name>;`
 
 ### **Example:**    
 
