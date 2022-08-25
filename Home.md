@@ -2,7 +2,7 @@
 
 Typedef used to create new identifiers from longer datatype specification. It  is similar to alias command. Typedef uses mainly in complex testbenches in System Verilog because it replaces the longer datatypes like int(unsigned longint, signed shortint), byte ,bit[7:0],logic[7:0] with identifiers in the code. Typedef uses in Class, Structure and  Enumeration to  make the datatype declarations  easier.  
   
-### **Syntax**  
+### **Syntax:**  
 
 `typedef <base_type> <size> <type_name>;`  
 
@@ -31,7 +31,7 @@ The main use of Typedef in class is that sometimes we use class variable before 
 
                                                    Fig 1 : typedef with class  
 
-The above output shows that typedef avoids the compiler error in class1 because class2 declaration is not done  at that time. If we didn't use 'typdef class2' at the beginning , it will show some compiler error.
+The above output shows that typedef avoids the compiler error in class1 because class2 declaration is not done  at that time. If we didn't use 'typdef class2' at the beginning , it will show some compiler error.It will display the text given inside the $display.
 
 ## **Typedef in Structure**  
 
@@ -66,15 +66,15 @@ The above output shows that typedef  in structure decreases the usage of longer 
 
 Typedef uses for when we need more than one variable to share the same enumeration values. Without Typedef we will get syntax error. Enumeration datatype create new variable for all values.
  
-### **Syntax**    
+### **Syntax:**    
 
  `enum { values } <type_name>;`
 
-### **Example**    
+### **Example:**    
 
 `typedef enum {RORITO,FLAIRFX,REYNOLDS} <e_pen>;`
 
-### **Output**    
+### **Output:**    
 
 The below figure shows the typedef with enum datatype  
 ![typeenum](https://user-images.githubusercontent.com/110484152/186602985-64dd1698-8a5d-4951-9a30-523acc0ad1bc.png)  
