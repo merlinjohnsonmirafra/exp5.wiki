@@ -50,7 +50,7 @@ Without Typedef, Structure may happen some compile errors in large complex testb
 `typedef struct{`  
 `string name;`  
 `byte id;`   
-`int age;`   
+`long int age;`   
 `} personal_ details;` 
 
 ### **Output:**    
@@ -60,7 +60,8 @@ The below figure shows the output of typedef with structure datatype.
 
                                                     Fig 2: Typedef with structure  
 
-The above output shows that typedef  in structure decreases the usage of longer datatypes by creating new variable. It can be used for whole program .   
+The above output shows that typedef  in structure decreases the usage of longer datatypes by creating new variable. It can be used for whole program .
+Here we use 'longint' datatype to create a new variable 'age'. So we can use 'age' instead of 'longint' in whole code.   
 
 ## **Typedef in Enumeration**   
 
@@ -68,18 +69,18 @@ Typedef uses for when we need more than one variable to share the same enumerati
  
 ### **Syntax:**    
 
- `enum { values } <type_name>;`
+ `enum { values } <type_ name>;`
 
 ### **Example:**    
 
-`typedef enum {RORITO,FLAIRFX,REYNOLDS} <e_pen>;`
+`typedef enum {RORITO,FLAIRFX,REYNOLDS} <e_ pen>;`
 
 ### **Output:**    
 
-The below figure shows the typedef with enum datatype  
+The below figure shows the typedef with 'enumeration datatype  
 ![typeenum](https://user-images.githubusercontent.com/110484152/186602985-64dd1698-8a5d-4951-9a30-523acc0ad1bc.png)  
 
-                                             Fig 3 : Typedef with enum datatype
+                                             Fig 3 : Typedef with enumeration datatype
 
-The above output shows that enum datatype with typedef .If we didn't use typedef with enum datatype, it will show syntax error. The output shows that enum datatype created a new variable 'e_pen' and initialize a variable 'pen'. After this, choose one value and assign to 'pen'. It will display the assigned value.   
+The above output shows that enum datatype with typedef .If we didn't use typedef with enumeration datatype, it will show syntax error. The output shows that enumeration datatype created a new variable 'e_ pen' and initialize a variable 'pen'. After this, choose one value and assign to 'pen'. It will display the assigned value.   
 
