@@ -25,8 +25,9 @@ The main use of Typedef in class is that sometimes we use class variable before 
 `fruit1 f;`  
 `endclass`  
 
-### **Output:**  
+### **Output:**    
 
+The below figure shows that output of typedef with class.
 ![typedef class](https://user-images.githubusercontent.com/110484152/186602737-1d67bede-f186-4483-822b-cc8d808c1f21.png)  
 
                                                    Fig 1 : Typedef with class  
