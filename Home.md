@@ -16,12 +16,12 @@ The main use of Typedef in class is that sometimes we use class variable before 
 
 ### **Example:**    
 
-`typedef class fruit2;`  
-`class fruit1;`  
+`typedef class fruit2;`//Use typedef to declare fruit2  
+`class fruit1;`  //fruit1 class declaration
 `fruit2 f;`  
 `endclass` 
 
-`class fruit2`  
+`class fruit2`  //fruit2 class declaration
 `fruit1 f;`  
 `endclass`  
 
@@ -47,11 +47,12 @@ Without Typedef, Structure may happen some compile errors in large complex testb
 
 ### **Example:**   
 
+//structure members declaration
 `typedef struct{`  
 `string name;`  
 `byte id;`   
 `long int age;`   
-`} personal_ details;` 
+`} personal_ details;` //structure name
 
 ### **Output:**    
 
@@ -80,7 +81,7 @@ Typedef uses for when we need more than one variable to share the same enumerati
 The below figure shows the typedef with 'enumeration datatype  
 ![typeenum](https://user-images.githubusercontent.com/110484152/186602985-64dd1698-8a5d-4951-9a30-523acc0ad1bc.png)  
 
-                                             Fig 3 : Typedef with enumeration datatype
+                                             Fig 3 : Typedef with Enumeration 
 
 The above output shows that enum datatype with typedef .If we didn't use typedef with enumeration datatype, it will show syntax error. The output shows that enumeration datatype created a new variable 'e_ pen' and initialize a variable 'pen'. After this, choose one value and assign to 'pen'. It will display the assigned value.   
 
