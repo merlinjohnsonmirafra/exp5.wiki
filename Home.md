@@ -46,7 +46,7 @@ int age;
 ### **Output:**    
 
 The below figure shows the output of typedef with structure datatype.
-![typestruct](https://user-images.githubusercontent.com/110484152/186602877-b8d33a64-3387-4ab1-b838-c4b3ec8129db.png)  
+![12](https://user-images.githubusercontent.com/110484152/186636386-2301edc3-eda9-498c-b038-84e4c3de68a4.png)
 
 The above output shows that typedef   
 
