@@ -14,11 +14,24 @@ The main use of Typedef in class is that sometimes we use class variable before 
 
 typedef class class_name;
 
-### **Example:**  
+### **Example:**    
+
+typedef class fruit2;  
+class fruit1;  
+fruit2 f;  
+endclass  
+
+class fruit2  
+fruit1f;  
+endclass  
 
 ### **Output:**  
 
-![typedef class](https://user-images.githubusercontent.com/110484152/186602737-1d67bede-f186-4483-822b-cc8d808c1f21.png)
+![typedef class](https://user-images.githubusercontent.com/110484152/186602737-1d67bede-f186-4483-822b-cc8d808c1f21.png)  
+
+                                                   Fig 1 : typedef with class  
+
+The above output shows that typedef should be used  
 
 
  
