@@ -35,30 +35,42 @@ typedef struct {
          datatype name;  
          }structure_name;
 
-### **Example:**  
+### **Example:**   
 
-### **Output:**  
+typedef struct{  
+string name;  
+byte id;  
+int age;  
+} personal_ details; 
 
-![typestruct](https://user-images.githubusercontent.com/110484152/186602877-b8d33a64-3387-4ab1-b838-c4b3ec8129db.png)
+### **Output:**    
+
+The below figure shows the output of typedef with structure datatype.
+![typestruct](https://user-images.githubusercontent.com/110484152/186602877-b8d33a64-3387-4ab1-b838-c4b3ec8129db.png)  
+
+The above output shows that typedef   
+
+
 
 
 ## **Typedef in Enumeration**   
 
 Typedef uses for when we need more than one variable to share the same enumeration values. Without Typedef we need to g  
  
-###**Syntax**    
+### **Syntax**    
 
-enum { <values> } <variable_name>;
-   
+ enum { <values> } <type_name>;
 
-### **Example**  
+### **Example**    
+
+typedef enum {RORITO,FLAIRFX,REYNOLDS} <type_name>;
 
 ### **Output**    
 
 The below figure shows the typedef with enum datatype  
 ![typeenum](https://user-images.githubusercontent.com/110484152/186602985-64dd1698-8a5d-4951-9a30-523acc0ad1bc.png)  
 
-                                                        Fig 2 : Packed Structure  
+                                             Fig 3 : Typedef with enum datatype
 
-The above output shows that enum datatype with typedef.If we didn't use typedef with enum
+The above output shows that enum datatype with typedef .If we didn't use typedef with enum datatype, it will show syntax error. The output shows that enum datatype created a new variable 'e_pen' and initialize a variable 'pen'. After this, choose one value and assign to 'pen'. It will display the assigned value.   
 
