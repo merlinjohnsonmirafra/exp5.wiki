@@ -28,7 +28,9 @@ The main use of Typedef in class is that sometimes we use class variable before 
 ### **Output:**    
 
 The below figure shows that output of typedef with class.
-![typedef class](https://user-images.githubusercontent.com/110484152/186602737-1d67bede-f186-4483-822b-cc8d808c1f21.png)  
+![typedef class](https://user-images.githubusercontent.com/110484152/186602737-1d67bede-f186-4483-822b-cc8d808c1f21.png)    
+
+Lab link:https://github.com/muneeb-mbytes/SystemVerilog_Course/tree/b7_team_kachori/data_type/typedef/classtypedef
 
                                                    Fig 1 : Typedef with class  
 
@@ -60,7 +62,10 @@ The below figure shows the output of typedef with structure datatype.
 
                                                     Fig 2: Typedef with structure  
 
-The above output shows that typedef in structure decreases the usage of longer datatypes by creating new variable. We can see that in example 'longint' datatype changed to 'age' ,it is a new variable that is created by using typedef in structure.   
+The above output shows that typedef in structure decreases the usage of longer datatypes by creating new variable. We can see that in example 'longint' datatype changed to 'age' ,it is a new variable that is created by using typedef in structure.    
+
+Lab link: https://github.com/muneeb-mbytes/SystemVerilog_Course/tree/b7_team_kachori/data_type/typedef/structtypedef   
+
 ## **Typedef in Enumeration**   
 
 Typedef uses for when we need more than one variable to share the same enumeration values. Without Typedef we will get syntax error. Enumeration datatype create new variable for all values.
@@ -76,9 +81,10 @@ Typedef uses for when we need more than one variable to share the same enumerati
 ### **Output:**    
 
 The below figure shows the typedef with 'enumeration datatype  
-![typeenum](https://user-images.githubusercontent.com/110484152/186602985-64dd1698-8a5d-4951-9a30-523acc0ad1bc.png)  
+![typeenum](https://user-images.githubusercontent.com/110484152/186602985-64dd1698-8a5d-4951-9a30-523acc0ad1bc.png)    
 
                                              Fig 3 : Typedef with Enumeration 
 
-The above output shows that enum datatype with typedef .If we didn't use typedef with enumeration datatype, it will show syntax error. The output shows that enumeration datatype created a new variable 'e_ pen' and initialize a variable 'pen'. After this, choose one value and assign to 'pen'. It will display the assigned value.   
+The above output shows that enum datatype with typedef .If we didn't use typedef with enumeration datatype, it will show syntax error. The output shows that enumeration datatype created a new variable 'e_ pen' and initialize a variable 'pen'. After this, choose one value and assign to 'pen'. It will display the assigned value.     
 
+Lab link: https://github.com/muneeb-mbytes/SystemVerilog_Course/tree/b7_team_kachori/data_type/typedef/enumtypedef
